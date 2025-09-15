@@ -18,9 +18,11 @@ This repo is an attempt to craft "readymade" templates for use in local AI hosti
 
 1. Clone this repository into your local development environment
 2. >cd into the folder of the repo on your local machine
-3. Run `docker-compose run -d`
+3. Run `docker-compose up -d`
 4. Access the Open WebUI at http://localhost:3000 (or a different port if you set a custom port)
 5. Enjoy!
+
+-- Balaji Abishek
 
 ## Key Learnings
 
